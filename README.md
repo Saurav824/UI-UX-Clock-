@@ -1,7 +1,7 @@
 
   # E-commerce Website Design
 
-  This is a code bundle for E-commerce Website Design. The original project is available at https://www.figma.com/design/gHC3yzbL02ODqVNA2KMSwy/E-commerce-Website-Design.
+  This is a code bundle for E-commerce Website Design. The original project is available at https://linked-wired-34364196.figma.site/#
 
   ## Running the code
 
